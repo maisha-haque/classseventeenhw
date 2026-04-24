@@ -1,0 +1,332 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+    font-family: "Josefin Sans", sans-serif;
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+text-decoration: none;
+display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    line-height: 0.8;
+}
+body{
+    background: linear-gradient(0deg,rgba(44, 43, 48, 1) 0%, rgba(124, 123, 126, 1) 58%, rgb(92, 86, 86) 100%);
+
+}
+/* HEADER + BANNER START */
+
+#banner{
+    background: url(../images/backgroung.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.navbar{
+    padding-bottom: 90px;
+}
+.logo{
+    color: rgb(245, 111, 124);
+    font-size: 20px;
+    font-weight: 700;
+}
+.nav-link{
+    color: rgb(165, 164, 164);
+    margin-right: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+}
+.nav-link:hover{
+    color: rgb(245, 111, 124);
+}
+.nav-link::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    height: 2px;
+    background: rgb(245, 111, 124);
+    transition: 0.4s;
+}
+
+.nav-link:hover::before{
+    width: 30%;
+}
+
+.signbtn a{
+    text-align: center;
+    padding: 8px 30px;
+    background:rgb(245, 111, 124) ;
+    border-radius: 50px;
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    transition: .4s;
+}
+.signbtn a:hover{
+    background:transparent ;
+    color: rgb(245, 111, 124);
+    border: 2px solid rgb(245, 111, 124);
+}
+.bannercontent{
+    padding: 85px 0 60px;
+}
+.bannercontent h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #D6D6D6;
+    line-height: 65px;
+    
+}
+.bannercontent span{
+    font-size: 60px;
+    font-weight: 700;
+    color: rgb(245, 111, 124);
+}
+.bannercontent p{
+    color: #D6D6D6;
+    font-size: 12px;
+    font-weight: 400;
+    margin-right: 195px;
+    opacity: .7;
+    line-height: 15px;
+}
+.bannercontent a{
+    margin:20px 0;
+    padding: 14px 20px;
+    text-align: center;
+    background:rgb(245, 111, 124) ;
+    border-radius: 50px;
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    transition: .4s;
+}
+.bannercontent a:hover{
+    background:transparent ;
+    color: rgb(245, 111, 124);
+    border: 2px solid rgb(245, 111, 124);
+}
+.bannercontent h6{
+    padding-top: 60px;
+    color: rgb(242, 196, 207);
+    font-size: 14px;
+    font-weight: 500;
+}
+.bannercontent h5{
+    padding-top: 5px ;
+    font-size: 20px;
+    color: rgb(242, 196, 207);
+    font-weight: 700;
+}
+
+/* HEADER + BANNER END */
+
+/* SLIDER PART START */
+#sliderspart{
+    padding: 45px 0;
+}
+.slidertext{
+    margin: 0 auto;
+    text-align: center;
+}
+.slidertext h3{
+ color: rgb(40, 39, 39);
+ font-size: 27px;
+ font-weight: 500px;
+ padding: 10px 0;
+}
+.slidertext h6{
+    color: rgb(242, 196, 207);
+    font-size: 18px;
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+.slider{
+    position: relative;
+    padding: 250px 0;
+    background: url(../images/ts.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50px;
+    
+}
+.two{
+    background: url(../images/week.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.three{
+    background: url(../images/frank.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.four{   
+    background: url(../images/lana.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.five{
+    background: url(../images/atlantic.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.slick-dots {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+}
+.slick-dots li button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgb(121, 120, 120);
+    border: none;
+    font-size: 0;
+    margin: 0 5px;
+}
+.slick-dots li.slick-active button {
+    background: rgb(242, 196, 207);
+}
+
+/* SLIDER PART END */
+
+/* COUNTERPART START */
+#counterpart{
+    padding: 65px;
+    align-items: center;
+}
+.box{
+    padding: 20PX;
+    background: rgb(100, 90, 91);
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.456);
+}
+.box h3{
+    color: rgb(245, 111, 124);
+}
+.box h5{
+    color: rgb(242, 196, 207);
+}
+/* COUNTERPART END */
+#songspart{
+    padding: 45px 0;
+}
+.songtext{
+    margin: 0 auto;
+    text-align: center;
+}
+.songtext h3{
+ color: rgb(40, 39, 39);
+ font-size: 27px;
+ font-weight: 500px;
+ padding: 10px 0;
+}
+.songtext h6{
+    color: rgb(242, 196, 207);
+    font-size: 18px;
+    padding-bottom: 10px;
+    font-weight: 400;
+}
+
+.song{
+    padding: 350px 0;
+    background: url(../images/blind.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 50px;
+    
+}
+.artic{
+    background: url(../images/artic.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.sc{
+    background: url(../images/sc.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.aplo{   
+    background: url(../images/aplo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.deja{
+    background: url(../images/deja.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;}
+.prev{
+    color: white;
+    font-size: 25px;
+    position: absolute;
+    z-index: 88;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+}
+.next{
+    color: white;
+    font-size: 25px;
+    position: absolute;
+    z-index: 88;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);}
+
+    /* countdown part */
+
+#countdownpart{
+    padding: 65px;
+    align-items: center;
+}
+.boxitem{
+    padding: 20PX;
+    background: rgb(63, 57, 58);
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.456);
+}
+.boxitem h3{
+    color: rgb(245, 111, 124);
+}
+.boxitem h5{
+    color: rgb(242, 196, 207);
+}
+.countdowntext{
+    margin: 0 auto;
+    text-align: center;
+}
+.countdowntext h3{
+ color: rgb(10, 10, 10);
+ font-size: 27px;
+ font-weight: 500px;
+ padding: 10px 0;
+}
+.countdowntext h6{
+    color: rgb(242, 196, 207);
+    font-size: 18px;
+    padding-bottom: 10px;
+    font-weight: 400;
+}
